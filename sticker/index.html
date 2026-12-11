@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head>
-  <meta charset="utf-8" />
+  <meta http-equiv="Content-Type" content="text/html" charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
 
   
   
@@ -106,10 +107,8 @@
         <a
           href="https://github.com/evcc-io/evcc"
           class="header__navigation__item"
-          aria-label="GitHub"
           title="GitHub"
           target="_blank"
-          rel="noopener noreferrer"
         >
           
 <svg
@@ -132,7 +131,6 @@
         >
           <select
             class="header__navigation__lang"
-            name="language"
             aria-label="Sprache"
             autocomplete="off"
             onchange="location.pathname = this.value"
@@ -145,7 +143,7 @@
               
               <option
                 value="/sticker/"
-                data-lang="de"
+                hreflang="de"
                 data-msg="Diese Seite ist auf Deutsch verfügbar."
                 data-switch="Zu Deutsch wechseln"
                 data-stay="Nein danke"
@@ -161,7 +159,7 @@
               
               <option
                 value="/en/sticker/"
-                data-lang="en"
+                hreflang="en"
                 data-msg="This page is available in English."
                 data-switch="Switch to English"
                 data-stay="No thanks"
@@ -175,7 +173,7 @@
               
               <option
                 value="/nl/"
-                data-lang="nl"
+                hreflang="nl"
                 data-msg="Deze pagina is beschikbaar in het Nederlands."
                 data-switch="Overschakelen naar Nederlands"
                 data-stay="Nee, bedankt"
@@ -189,7 +187,7 @@
               
               <option
                 value="/fr/"
-                data-lang="fr"
+                hreflang="fr"
                 data-msg="Cette page est disponible en français."
                 data-switch="Passer au français"
                 data-stay="Non merci"
@@ -203,7 +201,7 @@
               
               <option
                 value="/da/"
-                data-lang="da"
+                hreflang="da"
                 data-msg="Denne side findes på dansk."
                 data-switch="Skift til dansk"
                 data-stay="Nej tak"
@@ -217,7 +215,7 @@
               
               <option
                 value="/it/"
-                data-lang="it"
+                hreflang="it"
                 data-msg="Questa pagina è disponibile in italiano."
                 data-switch="Passa all’italiano"
                 data-stay="No, grazie"
@@ -231,7 +229,7 @@
               
               <option
                 value="/cs/"
-                data-lang="cs"
+                hreflang="cs"
                 data-msg="Tato stránka je dostupná v češtině."
                 data-switch="Přepnout do češtiny"
                 data-stay="Ne, děkuji"
@@ -345,7 +343,7 @@
 <script src="../js/languageMismatch.js" async type="module"></script>
 <link rel="stylesheet" href="../css/glightbox.min.css" />
 <script src="../js/glightbox.min.js"></script>
-<script>
+<script type="text/javascript">
     const lightbox = GLightbox({ selector: ".screenshot_link" });
 </script></body>
 
