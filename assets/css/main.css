@@ -628,10 +628,6 @@ footer svg {
   color: var(--accent-color);
 }
 
-.community-selected {
-  text-decoration: underline;
-}
-
 .sponsors {
   margin-bottom: 2em;
   max-width: var(--layout-width);
@@ -767,16 +763,8 @@ footer svg {
   margin-bottom: 2rem;
 }
 
-:root.dark [data-theme="dark"] {
-  text-decoration: underline;
-}
-
-:root:not(.dark) [data-theme="light"] {
-  text-decoration: underline;
-}
-
-/* theme-switch buttons sollen wie Links aussehen (früher waren sie <a href="#">) */
-button[data-theme] {
+button[data-theme],
+button[data-community] {
   background: none;
   border: 0;
   padding: 0;
@@ -784,6 +772,12 @@ button[data-theme] {
   font: inherit;
   color: var(--accent-color);
   cursor: pointer;
+}
+
+button[data-theme]:hover,
+button[data-community]:hover,
+button[aria-pressed="true"] {
+  text-decoration: underline;
 }
 
 .split {
