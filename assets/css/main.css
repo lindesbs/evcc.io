@@ -24,10 +24,10 @@
   --evcc-darker-green: #0ba631;
   --evcc-darkest-green: #076f20;
   --evcc-yellow: #faf000;
-  --evcc-dark-yellow: #ab8700; /* app's --evcc-darker-yellow, 3.4:1 on white (large text and icons only) */
-  --evcc-gray: #6b6c76; /* WCAG: >=4.5:1 auf weissem/hellgrauem Hintergrund */
+  --evcc-darker-yellow: #ab8700;
+  --evcc-gray: #6b6c76;
 
-  --evcc-accent1: var(--evcc-dark-yellow);
+  --evcc-accent1: var(--evcc-darker-yellow);
   --evcc-accent2: var(--evcc-darker-green);
   --evcc-accent3: var(--evcc-darkest-green);
 }
