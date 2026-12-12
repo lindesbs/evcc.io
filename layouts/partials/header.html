@@ -39,6 +39,7 @@
         >
           <select
             class="header__navigation__lang"
+            name="language"
             aria-label="{{ i18n "language" }}"
             autocomplete="off"
             onchange="location.pathname = this.value"
@@ -51,7 +52,7 @@
               {{ end }}
               <option
                 value="{{ $target.RelPermalink }}"
-                hreflang="{{ $lang }}"
+                data-lang="{{ $lang }}"
                 data-msg="{{ .Site.Params.langMsg }}"
                 data-switch="{{ .Site.Params.langSwitch }}"
                 data-stay="{{ .Site.Params.langStay }}"
