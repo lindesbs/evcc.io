@@ -79,3 +79,6 @@ other = 'Vorige bijdragen'
 
 [community_next]
 other = 'Volgende bijdragen'
+
+[community_tech]
+other = 'techniek'

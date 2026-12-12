@@ -79,3 +79,6 @@ other = 'Tidlige indlæg'
 
 [community_next]
 other = 'Næste indlæg'
+
+[community_tech]
+other = 'teknologi'

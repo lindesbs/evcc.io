@@ -1,6 +1,6 @@
 {{- $src := .Get "src" -}}
 {{- $width := .Get "width" -}}
-{{- $alt := or (.Get "alt") $src -}}
+{{- $alt := .Get "alt" -}}
 <div class="screenshot">
   <a href="/img/screenshots/{{ $src }}_light.webp" class="screenshot_link screenshot_link--light" data-glightbox
     data-gallery="light">

@@ -79,3 +79,6 @@ other = 'Publications précédentes'
 
 [community_next]
 other = 'Publications suivantes'
+
+[community_tech]
+other = 'technique'

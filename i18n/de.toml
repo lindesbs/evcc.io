@@ -79,3 +79,6 @@ other = 'Vorherige Beiträge'
 
 [community_next]
 other = 'Nächste Beiträge'
+
+[community_tech]
+other = 'Technik'
