@@ -24,7 +24,7 @@
   --evcc-darker-green: #0ba631;
   --evcc-darkest-green: #076f20;
   --evcc-yellow: #faf000;
-  --evcc-dark-yellow: #757100; /* WCAG: >=4.5:1 auf weissem Hintergrund */
+  --evcc-dark-yellow: #ab8700; /* app's --evcc-darker-yellow, 3.4:1 on white (large text and icons only) */
   --evcc-gray: #6b6c76; /* WCAG: >=4.5:1 auf weissem/hellgrauem Hintergrund */
 
   --evcc-accent1: var(--evcc-dark-yellow);
